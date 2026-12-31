@@ -1,11 +1,11 @@
 {
- "version": "1.13",
+ "version": "1.14",
  "android": {
-  "url": "https://raw.githubusercontent.com/muteny/muteny/72fe6be7c485dbe94722a905ce5f5b74e4293200/Muteny.apk",
-  "sha256": "8d79bcf231262d78b744e2b1b1d296223e3d9faf6323e50ac72d9860fdd128d2"
+  "url": "https://raw.githubusercontent.com/muteny/muteny/aafb2ab9b9cdadf84d779d58f5da465bf93cb337/Muteny.apk",
+  "sha256": "92ab03b8544280953739cc7374905f1c1781a76169fbc2c45681a263d978b5b9"
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/muteny/muteny/72fe6be7c485dbe94722a905ce5f5b74e4293200/Muteny-Update.exe",
-  "sha256": "528844d3be0ddd70b58cbfb574482426d9766f305ff653c67b9b89678953d8c3"
+  "url": "https://raw.githubusercontent.com/muteny/muteny/aafb2ab9b9cdadf84d779d58f5da465bf93cb337/Muteny-Update.exe",
+  "sha256": "882d9e7efe0566167b90032732402d374df9fc4c0aea47968147c6b0f091a34d"
  }
 }
