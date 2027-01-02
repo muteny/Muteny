@@ -24,6 +24,7 @@ curl -fsSL "$URL" -o "$T/box.zip"
 echo "$SUM  $T/box.zip" | sha256sum -c --quiet || { echo "The download was damaged. Try again."; exit 1; }
 python3 -c 'import sys,zipfile; zipfile.ZipFile(sys.argv[1]).extractall(sys.argv[2])' "$T/box.zip" "$T/app"
 cp "$T"/app/* "$TO/app/"
+rm -rf "$TO/app/trying" "$TO/app/before" "$TO/app/skipped-update"
 
 say "3 of 4  Setting it up"
 [ -x "$TO/venv/bin/python" ] || python3 -m venv "$TO/venv"
@@ -39,7 +40,7 @@ Wants=network-online.target
 [Service]
 User=muteny
 Environment=MUTENY_HEADLESS=1 MUTENY_HOME=/var/lib/muteny PYTHONUNBUFFERED=1
-ExecStart=/opt/muteny/venv/bin/python /opt/muteny/app/muteny_app.py
+ExecStart=/opt/muteny/venv/bin/python /opt/muteny/app/start.py
 Restart=always
 RestartSec=3
 TimeoutStopSec=20
