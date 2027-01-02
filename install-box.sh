@@ -11,10 +11,11 @@ case "$(uname -m)" in aarch64|x86_64) ;; *) echo "This needs a 64-bit system. In
 say "1 of 4  Getting the basics (a few minutes)"
 export DEBIAN_FRONTEND=noninteractive
 apt-get update -qq
-apt-get install -y -qq python3 python3-venv ca-certificates curl avahi-daemon >/dev/null
+apt-get install -y -qq python3 python3-venv ca-certificates curl avahi-daemon alsa-utils ffmpeg >/dev/null
 
 say "2 of 4  Getting Muteny"
 id muteny >/dev/null 2>&1 || useradd --system --home-dir "$DATA" --shell /usr/sbin/nologin muteny
+usermod -aG audio muteny                  # to hear the TV through a USB sound adapter, if there is one
 mkdir -p "$TO/app" "$DATA"
 T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
 curl -fsSL "$FEED" -o "$T/latest.json"
