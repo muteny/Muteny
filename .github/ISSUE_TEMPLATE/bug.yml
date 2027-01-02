@@ -1,0 +1,30 @@
+name: Something didn’t work
+description: An ad got through, it skipped too far, or the app got stuck
+labels: [bug]
+body:
+  - type: dropdown
+    id: what
+    attributes:
+      label: What happened?
+      options: [It missed an ad, It skipped too far, It muted or skipped my show, It can’t find or connect to my TV, Something else]
+    validations: {required: true}
+  - type: textarea
+    id: more
+    attributes:
+      label: Tell us more
+      description: What were you watching, was it live or a recording, and about what time was it?
+    validations: {required: true}
+  - type: input
+    id: tv
+    attributes:
+      label: Your TV
+      placeholder: LG OLED65C3
+  - type: input
+    id: version
+    attributes:
+      label: Muteny version
+      description: In Settings, under Updates
+      placeholder: "1.21"
+  - type: markdown
+    attributes:
+      value: Issues here are public, so please leave out anything private, such as your address or passwords.

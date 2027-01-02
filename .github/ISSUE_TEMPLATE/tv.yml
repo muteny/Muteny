@@ -1,0 +1,25 @@
+name: How Muteny does on my TV
+description: Tell us if it works on yours, or ask for another brand or app
+labels: [tv]
+body:
+  - type: input
+    id: tv
+    attributes:
+      label: Your TV
+      description: Brand and model, usually in the TV’s settings under About
+      placeholder: LG OLED65C3
+    validations: {required: true}
+  - type: dropdown
+    id: how
+    attributes:
+      label: How does it do?
+      options: [Works well, Works a little, Doesn’t work, Haven’t tried. I’d like this one supported]
+    validations: {required: true}
+  - type: input
+    id: apps
+    attributes:
+      label: Which streaming apps do you use most?
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
