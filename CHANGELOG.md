@@ -1,5 +1,11 @@
 # What’s new
 
+**1.27** · January 2, 2027
+- New: with listening on, your phone notices when the same ten seconds play again. Ads do that and shows rarely do, so it can find ads that have no label and that nobody pointed out
+- Fixed: **Skip ads it missed** sometimes couldn’t read the player’s clock, and then only muted
+- Stops completely two minutes after the TV goes off. It looks for the TV again every 15 minutes or so, or when you open the app
+- Never stays muted longer than 3½ minutes without seeing an ad label
+
 **1.26** · January 2, 2027
 - Fixed: **Skip ads it missed** could jump far ahead or back to the start of a show. Muteny now reads the player’s own clock and checks where it is before it plays
 - If it can’t find your show, it goes back to where you were
