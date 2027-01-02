@@ -32,7 +32,7 @@ It works over your home Wi-Fi, using the same skip, play and mute buttons as you
 
 ## What works today
 
-Muteny is young. It’s built and tested in one home, on one TV: a 2016 LG OLED B6. Other LG smart TVs may work, and [hearing how yours does](https://github.com/muteny/Muteny/issues/new?template=tv.yml) helps a lot.
+Muteny is young. It’s built and tested in one home, on one TV: a 2026 LG OLED B6. Other LG smart TVs may work, and [hearing how yours does](https://github.com/muteny/Muteny/issues/new?template=tv.yml) helps a lot.
 
 | What’s on | What Muteny does |
 | --- | --- |
