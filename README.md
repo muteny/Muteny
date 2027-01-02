@@ -38,7 +38,7 @@ Muteny is young. It’s built and tested in one home, on one TV: a 2026 LG OLED 
 | --- | --- |
 | **Ads marked “Sponsored” in YouTube TV recordings** | Skipped |
 | **Ads marked “Sponsored” on live YouTube TV** | Muted |
-| **Ads with no label, in recordings** | Tap **Skip ads it missed**. Muteny finds where the show’s own logo or colors come back |
+| **Ads with no label, in recordings** | Tap **Skip ads it missed**. Muteny keeps going until the show’s own logo or colors come back |
 | **Knowing ads by their sound** | An experiment. Off unless you turn it on |
 | **Other streaming apps and other brands of TV** | Not yet |
 

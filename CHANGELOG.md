@@ -1,5 +1,10 @@
 # What’s new
 
+**1.23** · January 2, 2027
+- **Skip ads it missed** now keeps going until it sees your show in the preview photos. If it doesn’t know the show yet, it looks at the photos from just before the ads first
+- Ads with a logo like the channel’s are less likely to stop it early
+- Removed the microphone test
+
 **1.22** · January 2, 2027
 - New: tap **That was my show** if Muteny got it wrong. The sound comes back, or you go back to where you were
 - The sound always comes back by itself if something goes wrong
