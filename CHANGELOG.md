@@ -1,5 +1,11 @@
 # What’s new
 
+**1.26** · January 2, 2027
+- Fixed: **Skip ads it missed** could jump far ahead or back to the start of a show. Muteny now reads the player’s own clock and checks where it is before it plays
+- If it can’t find your show, it goes back to where you were
+- It never stays muted longer than 4 minutes without seeing an ad label
+- On a PC, **Skip ads it missed** only mutes for now
+
 **1.25** · January 2, 2027
 - When your phone hears an ad it knows, the sound now stays off until your show is back, or until you tap **My show is back**
 - After hearing an ad, it also learns what your show looks like first, so it finds its way back more often
