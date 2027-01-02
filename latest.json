@@ -1,15 +1,15 @@
 {
- "version": "1.22",
+ "version": "1.23",
  "android": {
-  "url": "https://raw.githubusercontent.com/muteny/muteny/1a380a7032ad567fd049042430c441c4dd924161/Muteny.apk",
-  "sha256": "a7c72664fc5b832997309ff7a108c7b89575da5db7e341c395b719fed480f77e"
+  "url": "https://raw.githubusercontent.com/muteny/muteny/f29a629689b6b1f1873caa99a2fd0fbc0bbd45d1/Muteny.apk",
+  "sha256": "00acaeb655930d47d2c7410b91c082398446fa80e36f2261c41d47872f6fd1d5"
  },
  "windows": {
-  "url": "https://raw.githubusercontent.com/muteny/muteny/1a380a7032ad567fd049042430c441c4dd924161/Muteny-Update.exe",
-  "sha256": "677cc94fa3b655c8457316158217a247ad16e041c9bfa9295b99c1a692aa36a8"
+  "url": "https://raw.githubusercontent.com/muteny/muteny/f29a629689b6b1f1873caa99a2fd0fbc0bbd45d1/Muteny-Update.exe",
+  "sha256": "32ddb5927d2d7b56f2ce62414c5c7e660aab6976fdb498aab71b30040f8f202a"
  },
  "box": {
-  "url": "https://raw.githubusercontent.com/muteny/muteny/1a380a7032ad567fd049042430c441c4dd924161/Muteny-Box.zip",
-  "sha256": "47de9269f9d461c87048a8cc18b51c4bad7e8529e55a9ebee2706161644acf7e"
+  "url": "https://raw.githubusercontent.com/muteny/muteny/f29a629689b6b1f1873caa99a2fd0fbc0bbd45d1/Muteny-Box.zip",
+  "sha256": "0a375eba003147468b8121592a16b5cabb9c95e0bd26ca375ad74dd2fb73615d"
  }
 }
