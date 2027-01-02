@@ -88,16 +88,18 @@ It’s good to [read a script](install-box.sh) before you run it. Afterwards, op
 
 **It missed an ad, or skipped too far.** Please [tell us](https://github.com/muteny/Muteny/issues/new?template=bug.yml). What you were watching and about when is enough to start with.
 
-## Thanks
+## Similar projects
 
-These projects work on the same problem in other ways, and reading them taught us a lot. Muteny doesn’t use their code. If yours isn’t an LG TV, one of them may suit you better.
+Other people are tackling TV ads too, each in a different way. If yours isn’t an LG TV, one of these may suit you better.
 
-- [The Clicker](https://github.com/michigandrew/the-clicker) watches an Apple TV through a capture card and looks for the channel’s logo
-- [Skipper](https://github.com/fivestarspicy/skipper-oss) plays YouTube TV on a Raspberry Pi and covers ads during live sports
-- [AdHush](https://github.com/socrtwo/adhush) lets many small clues vote
-- [Muter](https://github.com/pkamb/Muter) listens for the silences between ads
+- [The Clicker](https://github.com/michigandrew/the-clicker): Apple TV with a capture card
+- [Skipper](https://github.com/fivestarspicy/skipper-oss): live sports on a Raspberry Pi
+- [AdHush](https://github.com/socrtwo/adhush): Raspberry Pi or Android
+- [Muter](https://github.com/pkamb/Muter): Raspberry Pi, by sound
 
-Muteny is built with a lot of help from [Claude](https://claude.com).
+## About
+
+Muteny started with one annoyed viewer, one TV and too many ads. It’s designed and tested at home, and coded with [Claude](https://claude.com).
 
 ## License
 
