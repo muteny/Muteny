@@ -1,5 +1,13 @@
 # What’s new
 
+**1.22** · January 2, 2027
+- New: tap **That was my show** if Muteny got it wrong. The sound comes back, or you go back to where you were
+- The sound always comes back by itself if something goes wrong
+- Waits a little longer before unmuting in the middle of an ad
+- Skips unlabelled ads in more shows, even when the channel has no logo on screen
+- Learns long ad breaks by sound all the way through
+- On a small box, an update that doesn’t work undoes itself
+
 **1.21** · January 2, 2027
 - Skips ads that have no label by finding where the show’s own logo comes back
 - Can learn ads by their sound with your phone’s microphone (experimental, off by default)
