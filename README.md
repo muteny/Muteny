@@ -76,7 +76,7 @@ It’s good to [read a script](install-box.sh) before you run it. Afterwards, op
 ## Your privacy
 
 - Muteny talks to your TV over your home network, and to GitHub to look for updates. There’s no account, no tracking and no server of ours.
-- Screenshots are looked at and thrown away. They’re only kept if you tap **Record an ad break**, and then only where you choose to save them.
+- Screenshots are looked at and thrown away. They’re only kept if you tap **Record ad break**, and then only where you choose to save them.
 - If you turn on listening, sound is handled on your phone and never saved or sent. Muteny only keeps number patterns that can recognize an ad it has heard before. If you also turn on **Help train the ad model**, a few rough numbers about the sound are saved with your history. They’re too coarse to hear words in.
 - Your history, such as how long ad breaks were, stays on your phone unless you choose a place in Google Drive.
 

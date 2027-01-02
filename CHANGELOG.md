@@ -1,5 +1,11 @@
 # What’s new
 
+**1.25** · January 2, 2027
+- When your phone hears an ad it knows, the sound now stays off until your show is back, or until you tap **My show is back**
+- After hearing an ad, it also learns what your show looks like first, so it finds its way back more often
+- If it finds your show very quickly, it checks the moments before too, so you don’t miss the beginning
+- On the home page: **Record ad break**, **Ads learned**, and a small microphone that’s green while your phone is listening
+
 **1.24** · January 2, 2027
 - After you tap **Skip ads it missed**, the sound stays off until Muteny is sure your show is back
 - Starts your show where it begins, usually within a second or two. Before, it could be up to 15 seconds early
