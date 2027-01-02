@@ -1,5 +1,11 @@
 # What’s new
 
+**1.24** · January 2, 2027
+- After you tap **Skip ads it missed**, the sound stays off until Muteny is sure your show is back
+- Starts your show where it begins, usually within a second or two. Before, it could be up to 15 seconds early
+- If it can’t tell, it stays quiet until you tap **My show is back**
+- The recording card turns red while it’s on, so **Stop recording** is easy to find
+
 **1.23** · January 2, 2027
 - **Skip ads it missed** now keeps going until it sees your show in the preview photos. If it doesn’t know the show yet, it looks at the photos from just before the ads first
 - Ads with a logo like the channel’s are less likely to stop it early
